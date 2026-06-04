@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=System Informer
+Type=Application
+Exec=LinuxProcessHacker
+Icon=sysinformer
+Comment=Advanced Process and Wine DLL Manager
+Categories=System;Monitor;

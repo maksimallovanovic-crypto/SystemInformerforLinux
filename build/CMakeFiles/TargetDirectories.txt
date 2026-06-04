@@ -1,0 +1,5 @@
+/home/luka/Документы/Project/SystemInfoLinux/build/CMakeFiles/LinuxProcessHacker.dir
+/home/luka/Документы/Project/SystemInfoLinux/build/CMakeFiles/edit_cache.dir
+/home/luka/Документы/Project/SystemInfoLinux/build/CMakeFiles/rebuild_cache.dir
+/home/luka/Документы/Project/SystemInfoLinux/build/CMakeFiles/LinuxProcessHacker_autogen_timestamp_deps.dir
+/home/luka/Документы/Project/SystemInfoLinux/build/CMakeFiles/LinuxProcessHacker_autogen.dir
